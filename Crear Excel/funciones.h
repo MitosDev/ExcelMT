@@ -3,4 +3,3 @@
 #include <fstream>
 
 void setNuevoNombre(std::string);
-void cambiarBCV();
